@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Jay 👋
 
-<!--
-**PatelJay26/PatelJay26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year BTech CSE (AI/ML) student, learning Python, data science and machine learning by building projects.
 
-Here are some ideas to get you started:
+## What I'm building
+- [AI Salary Predictor](https://github.com/PatelJay26/ai-salary-predictor): salary prediction with scikit-learn and a Streamlit app
+- [Data Explorer](https://github.com/PatelJay26/data-explorer): cleaning and visualizing the Titanic dataset
+- [Marks Analyzer](https://github.com/PatelJay26/mark-analyzer): student marks analysis with Pandas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python · Pandas · NumPy · scikit-learn · Matplotlib · Git & GitHub
+
+## Currently
+Improving my ML projects and looking for internship opportunities.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/jay-patel2611/)
